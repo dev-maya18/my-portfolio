@@ -207,11 +207,13 @@
       }
     }
     
+
 .hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 40px;
+  gap: 45px;
+  min-height: 85vh;
 }
 
 .hero-content {
@@ -219,26 +221,33 @@
 }
 
 .hero-video {
-  flex: 1;
-  max-width: 500px;
+  flex: 1.2;
+  width: 100%;
+  max-width: 650px;
   overflow: hidden;
-  border-radius: 20px;
+  border-radius: 22px;
 }
 
 .hero-video video {
-  width: 100%;
   display: block;
-  border-radius: 20px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 22px;
 }
 
 @media (max-width: 768px) {
   .hero {
     flex-direction: column;
+    justify-content: center;
     text-align: center;
+    padding: 50px 20px;
   }
 
   .hero-video {
     width: 100%;
+    max-width: 100%;
   }
 }
 
@@ -275,12 +284,13 @@
     <a href="#contact" class="btn">Let's Work Together ♡</a>
   </div>
 
-  <div class="hero-video">
-    <video controls autoplay muted loop playsinline>
-      <source src="kids-games-world.mp4" type="video/mp4">
-      Your browser does not support video.
-    </video>
-  </div>
+  
+<div class="hero-video">
+  <video autoplay muted loop playsinline preload="auto">
+    <source src="kids-games-world.mp4" type="video/mp4">
+  </video>
+</div>
+
 </div>
 
     </div>
