@@ -206,6 +206,42 @@
         min-height: 75vh;
       }
     }
+    
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-video {
+  flex: 1;
+  max-width: 500px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.hero-video video {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-video {
+    width: 100%;
+  }
+}
+
   </style>
 </head>
 
@@ -223,16 +259,30 @@
 
   <main>
     <div class="hero" id="home">
-      <div class="hero-content">
-        <div class="tag">WELCOME TO MY PORTFOLIO</div>
-        <h1>Hello, I'm <span>Maya.</span></h1>
-        <p>
-          I'm a Frontend Developer passionate about creating
-          beautiful, modern and responsive websites.
-          I turn ideas into digital experiences.
-        </p>
-        <a href="#contact" class="btn">Let's Work Together ♡</a>
-      </div>
+     
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+    <h1>Hello, I'm <span>Maya.</span></h1>
+
+    <p>
+      I'm a Frontend Developer passionate about creating
+      beautiful, modern and responsive websites.
+      I turn ideas into digital experiences.
+    </p>
+
+    <a href="#contact" class="btn">Let's Work Together ♡</a>
+  </div>
+
+  <div class="hero-video">
+    <video controls autoplay muted loop playsinline>
+      <source src="kids-games-world.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  </div>
+</div>
+
     </div>
 
     <section id="about">
